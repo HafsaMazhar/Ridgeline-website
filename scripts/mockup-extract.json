@@ -1,0 +1,1187 @@
+{
+  "about.html": {
+    "title": "About — Ridgeline",
+    "h1": "We built the calculator we wished existed before we called a contractor.",
+    "breadcrumb": "Ridgeline / About",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "affiliate-disclosure.html": {
+    "title": "Affiliate Disclosure — Ridgeline",
+    "h1": "Affiliate Disclosure",
+    "breadcrumb": "Ridgeline / Affiliate Disclosure",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "best-gutter-guard-brands.html": {
+    "title": "Best Gutter Guard Brands, Tested and Compared — Ridgeline",
+    "h1": "Best Gutter Guard Brands, Tested and Compared",
+    "breadcrumb": "Ridgeline / Roofing / Best Gutter Guard Brands",
+    "tagPill": "Best of · product comparison",
+    "introP": "Ranked on debris-shedding performance, cost per linear foot, and how they hold up under real installer feedback — not who pays us the most.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$9",
+      "$14",
+      "$11",
+      "$16",
+      "$6",
+      "$9",
+      "$3",
+      "$5"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Do gutter guards eliminate cleaning entirely?",
+      "Are gutter guards worth it if I don't have many trees nearby?"
+    ]
+  },
+  "best-metal-roofing-installers.html": {
+    "title": "Best Metal Roofing Installers by Region — Ridgeline",
+    "h1": "Best Metal Roofing Installers by Region",
+    "breadcrumb": "Ridgeline / Roofing / Best Metal Roofing Installers",
+    "tagPill": "Best of · region-templated directory",
+    "introP": "Ranked on standing-seam and corrugated experience, manufacturer certifications, and verified reviews — not who pays us the most. Results below are localized to Austin, TX.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Why does metal roofing need a specialist installer?",
+      "Do companies pay to be ranked higher?"
+    ]
+  },
+  "best-reinsulation-options.html": {
+    "title": "Best Re-Insulation Options After Foam Removal — Ridgeline",
+    "h1": "Best Re-Insulation Options After Foam Removal",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Best Re-Insulation Options",
+    "tagPill": "Best of · materials compared",
+    "introP": "Ranked on R-value per dollar, install speed, and how forgiving each option is if there's any residual moisture concern — not who pays us the most.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1",
+      "$1",
+      "$1",
+      "$1",
+      "$1",
+      "$3",
+      "$3",
+      "$5"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Can I re-insulate immediately after removal?",
+      "Is it ever worth switching materials entirely?"
+    ]
+  },
+  "best-roofing-companies.html": {
+    "title": "7 Best Roofing Companies Near You — Austin, TX — Ridgeline",
+    "h1": "7 Best Roofing Companies Near You",
+    "breadcrumb": "Ridgeline / Roofing / Best Roofing Companies Near You",
+    "tagPill": "Best of · state-templated directory",
+    "introP": "Ranked on licensing, verified reviews, response time and storm-claim experience — not who pays us the most. Results below are localized to Austin, TX.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "How is this list different from a generic directory?",
+      "Do companies pay to be ranked higher?"
+    ]
+  },
+  "best-roofing-financing-options.html": {
+    "title": "Best Roofing Financing Options in 2026 — Ridgeline",
+    "h1": "Best Roofing Financing Options in 2026",
+    "breadcrumb": "Ridgeline / Roofing / Best Roofing Financing Options",
+    "tagPill": "Best of · financing",
+    "introP": "Ranked on APR range, typical approval speed, and whether a plan reports to credit bureaus — not who pays us the most for placement.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$10",
+      "$30"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Is contractor financing ever a bad idea?",
+      "Will checking rates hurt my credit score?"
+    ]
+  },
+  "best-solar-battery-systems.html": {
+    "title": "Best Solar Battery/Backup Systems Compared — Ridgeline",
+    "h1": "Best Solar Battery/Backup Systems Compared",
+    "breadcrumb": "Ridgeline / Solar / Best Battery/Backup Systems",
+    "tagPill": "Best of · product comparison",
+    "introP": "Ranked on usable capacity per dollar, warranty length, and whole-home vs. partial-home backup capability — not who pays us the most.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$11,500",
+      "$14,000",
+      "$9,200",
+      "$11,000",
+      "$17,000",
+      "$20,500",
+      "$6,000",
+      "$7,200"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Do I need a battery at all if I already have solar?",
+      "How many batteries do I need for whole-home backup?"
+    ]
+  },
+  "best-solar-companies-by-state.html": {
+    "title": "Best Solar Companies by State — Ridgeline",
+    "h1": "Best Solar Companies by State",
+    "breadcrumb": "Ridgeline / Solar / Best Solar Companies by State",
+    "tagPill": "Best of · state-templated directory",
+    "introP": "Ranked on NABCEP certification, warranty terms, and verified reviews — not who pays us the most. Showing Texas; select another of our top 10 states below.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": true,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Why does this list change by state?",
+      "Do companies pay to be ranked higher?"
+    ]
+  },
+  "best-solar-financing-options.html": {
+    "title": "Best Solar Financing & Loan Options — Ridgeline",
+    "h1": "Best Solar Financing & Loan Options",
+    "breadcrumb": "Ridgeline / Solar / Best Solar Financing & Loan Options",
+    "tagPill": "Best of · financing",
+    "introP": "Ranked on APR range, whether the loan preserves your incentive eligibility, and typical approval speed — not who pays us the most for placement.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$0",
+      "$0"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Why does ownership matter so much post-2025?",
+      "Will checking rates hurt my credit score?"
+    ]
+  },
+  "best-spray-foam-removal-companies.html": {
+    "title": "Best Spray Foam Removal Companies Near You — Ridgeline",
+    "h1": "Best Spray Foam Removal Companies Near You",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Best Removal Companies Near You",
+    "tagPill": "Best of · state-templated directory",
+    "introP": "Ranked on confined-space safety equipment, mold/moisture remediation capability, and verified reviews — not who pays us the most. Results below are localized to Austin, TX.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Should I get a mold inspection before calling a removal company?",
+      "Do companies pay to be ranked higher?"
+    ]
+  },
+  "city-austin-roofing.html": {
+    "title": "Roofing Costs in Austin, TX — Ridgeline",
+    "h1": "Roofing Costs in Austin, TX",
+    "breadcrumb": "Ridgeline / Roofing / Texas / Austin",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": true,
+    "priceNums": [
+      "$10",
+      "$12",
+      "$10,200",
+      "$12,600",
+      "$18,400",
+      "$23,500",
+      "$23,000",
+      "$32,000"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Is Austin roofing more expensive than the Texas average?",
+      "Do I need a permit to replace my roof in Austin?"
+    ]
+  },
+  "contact.html": {
+    "title": "Contact — Ridgeline",
+    "h1": "Contact the Ridgeline editorial team",
+    "breadcrumb": "Ridgeline / Contact",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "contributor-bios.html": {
+    "title": "Contributor Bios — Ridgeline",
+    "h1": "The people researching, writing, and reviewing Ridgeline",
+    "breadcrumb": "Ridgeline / Contributor Bios",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "diy-vs-professional-spray-foam-removal.html": {
+    "title": "DIY vs. Professional Spray Foam Removal — Ridgeline",
+    "h1": "DIY vs. Professional Spray Foam Removal: What's Actually Safe",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / DIY vs. Professional",
+    "tagPill": "Explainer · safety",
+    "introP": "A plain-English look at what a homeowner can reasonably handle themselves versus when confined-space or contamination risk means it's a job for a specialist.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Is spray foam removal always necessary if I see a small amount of mold?",
+      "What protection would I need at minimum for a small DIY job?"
+    ]
+  },
+  "diy-vs-professional-spray-foam-removal__1_.html": {
+    "title": "DIY vs. Professional Spray Foam Removal — Ridgeline",
+    "h1": "DIY vs. Professional Spray Foam Removal: What's Actually Safe",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / DIY vs. Professional",
+    "tagPill": "Explainer · safety",
+    "introP": "A plain-English look at what a homeowner can reasonably handle themselves versus when confined-space or contamination risk means it's a job for a specialist.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Is spray foam removal always necessary if I see a small amount of mold?",
+      "What protection would I need at minimum for a small DIY job?"
+    ]
+  },
+  "diy-vs-professional-spray-foam-removal__2_.html": {
+    "title": "DIY vs. Professional Spray Foam Removal — Ridgeline",
+    "h1": "DIY vs. Professional Spray Foam Removal: What's Actually Safe",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / DIY vs. Professional",
+    "tagPill": "Explainer · safety",
+    "introP": "A plain-English look at what a homeowner can reasonably handle themselves versus when confined-space or contamination risk means it's a job for a specialist.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Is spray foam removal always necessary if I see a small amount of mold?",
+      "What protection would I need at minimum for a small DIY job?"
+    ]
+  },
+  "editorial-policy.html": {
+    "title": "Editorial Policy — Ridgeline",
+    "h1": "How we research costs, and how we keep it separate from how we make money",
+    "breadcrumb": "Ridgeline / Editorial Policy",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "energy-bill-rvalue-tool.html": {
+    "title": "Energy-Bill Impact / R-Value Tool — Ridgeline",
+    "h1": "Energy-Bill Impact / R-Value Tool",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Energy-Bill Impact / R-Value Tool",
+    "tagPill": "Free calculator · shareable result",
+    "introP": "Curious what upgrading your insulation is actually worth in dollars, not just R-value jargon? See your estimated savings in under a minute.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$340",
+      "$510"
+    ],
+    "resultAmt": "$340 – $510/year",
+    "sliderDefaults": [
+      "1,800"
+    ],
+    "faqQuestions": []
+  },
+  "financing-calculator.html": {
+    "title": "Financing / Monthly Payment Calculator — Ridgeline",
+    "h1": "Financing / Monthly Payment Calculator",
+    "breadcrumb": "Ridgeline / Tools & Calculators / Financing Calculator",
+    "tagPill": "Free calculator · works with any job cost",
+    "introP": "One shared calculator for every job on Ridgeline — roofing, spray foam removal or solar. Drop in a total cost and see what it actually looks like as a monthly payment.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$11,200",
+      "$11,200",
+      "$186",
+      "$11,200",
+      "$4,424",
+      "$11,200",
+      "$15,624"
+    ],
+    "resultAmt": "$186/mo",
+    "sliderDefaults": [
+      "9.9%"
+    ],
+    "faqQuestions": []
+  },
+  "foam-problem-diagnoser.html": {
+    "title": "\"Should This Foam Come Out?\" Problem Diagnoser — Ridgeline",
+    "h1": "\"Should This Foam Come Out?\" Problem Diagnoser",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / \"Should This Foam Come Out?\"",
+    "tagPill": "60-second quiz · plain-English assessment",
+    "introP": "Odor, mold, moisture — four quick questions turn a vague worry into a clear next step, without a $400 inspection call just to find out if you even need one.",
+    "hasQuizCard": true,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$400"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "foam-type-identifier.html": {
+    "title": "Open- vs. Closed-Cell Foam Identifier — Ridgeline",
+    "h1": "Open- vs. Closed-Cell Foam Identifier",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Open- vs. Closed-Cell Identifier",
+    "tagPill": "30-second quiz · no foam sample needed",
+    "introP": "Don't know which type you have? Three quick questions about how it looks and feels will tell you — and set up an accurate cost estimate right after.",
+    "hasQuizCard": true,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-early-roof-leak-signs.html": {
+    "title": "How to Spot Early Roof Leak Signs — Ridgeline",
+    "h1": "How to Spot Early Roof Leak Signs",
+    "breadcrumb": "Ridgeline / Roofing / Guides / Early Leak Signs",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$350",
+      "$650",
+      "$1,200",
+      "$4,000",
+      "$400",
+      "$400",
+      "$750"
+    ],
+    "resultAmt": "$350–$650 vs. $1,200–$4,000+",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-federal-solar-credit-changes.html": {
+    "title": "What the End of the 25D Federal Solar Credit Means — Ridgeline",
+    "h1": "What the End of the 25D Federal Solar Credit Means for Homeowners",
+    "breadcrumb": "Ridgeline / Solar / Guides / Federal Credit Changes",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "30% credit → largely phased out",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-hail-season-prep.html": {
+    "title": "Hail Season Roof Prep Checklist — Ridgeline",
+    "h1": "Hail Season Roof Prep Checklist",
+    "breadcrumb": "Ridgeline / Roofing / Guides / Hail Season Prep",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "≈ 2 hours",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-is-solar-worth-it.html": {
+    "title": "Is Solar Worth It Without the Federal Tax Credit? — Ridgeline",
+    "h1": "Is Solar Worth It Without the Federal Tax Credit?",
+    "breadcrumb": "Ridgeline / Solar / Guides / Is Solar Worth It",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "8–10 yrs → 10–13 yrs",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-new-roof-cost-2026.html": {
+    "title": "How Much Does a New Roof Cost in 2026? Real Numbers by Material — Ridgeline",
+    "h1": "How Much Does a New Roof Cost in 2026? Real Numbers by Material",
+    "breadcrumb": "Ridgeline / Roofing / Guides / New Roof Cost 2026",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$9,400",
+      "$13,100",
+      "$8,900",
+      "$10,400",
+      "$10,200",
+      "$13,100",
+      "$17,800",
+      "$22,900"
+    ],
+    "resultAmt": "$9,400 – $13,100",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-open-vs-closed-cell.html": {
+    "title": "Open- vs. Closed-Cell: Why It Matters for Removal Cost — Ridgeline",
+    "h1": "Open- vs. Closed-Cell: Why It Matters for Removal Cost",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Guides / Open vs. Closed-Cell",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1",
+      "$2",
+      "$2",
+      "$4",
+      "$1",
+      "$2",
+      "$2",
+      "$4"
+    ],
+    "resultAmt": "$1.50–$2.50 vs. $2.50–$4.00 / sq ft",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "guide-spray-foam-removal-cost-2026.html": {
+    "title": "How Much Does Spray Foam Removal Cost in 2026? — Ridgeline",
+    "h1": "How Much Does Spray Foam Removal Cost in 2026? Real Numbers by Location",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Guides / Removal Cost 2026",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$2,200",
+      "$4,500",
+      "$1",
+      "$3",
+      "$2",
+      "$4",
+      "$2",
+      "$5"
+    ],
+    "resultAmt": "$2,200 – $4,500",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "gutter-calculator.html": {
+    "title": "Gutter & Gutter-Guard Cost Calculator — Ridgeline",
+    "h1": "Gutter & Gutter-Guard Cost Calculator",
+    "breadcrumb": "Ridgeline / Roofing / Gutter & Gutter-Guard Cost Calculator",
+    "tagPill": "Free calculator · common roofing add-on",
+    "introP": "Getting a roof replaced is often the moment homeowners also deal with gutters. Price both separately, or see what adding guards costs on top of new gutters.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1,440",
+      "$2,240",
+      "$960",
+      "$1,760",
+      "$2,400",
+      "$4,000",
+      "$189",
+      "$249"
+    ],
+    "resultAmt": "$1,440 – $2,240",
+    "sliderDefaults": [
+      "160"
+    ],
+    "faqQuestions": []
+  },
+  "landing-page-v2.html": {
+    "title": "Ridgeline — Roofing, Spray Foam Removal & Solar Guides",
+    "h1": "Know the real costbefore anyonetries to sell you one.",
+    "breadcrumb": "",
+    "tagPill": "Explore by vertical",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$9,400",
+      "$13,100"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "metal-vs-asphalt-vs-tile.html": {
+    "title": "Metal vs. Asphalt vs. Tile Roofing: Full 2026 Comparison — Ridgeline",
+    "h1": "Metal vs. Asphalt vs. Tile Roofing: The Full 2026 Comparison",
+    "breadcrumb": "Ridgeline / Roofing / Metal vs. Asphalt vs. Tile",
+    "tagPill": "Comparison · optional regional pricing",
+    "introP": "We compared cost per square, real-world lifespan and resale impact across all three so you don't have to guess which one is right for your climate and budget.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$9,400",
+      "$13,100",
+      "$390",
+      "$460",
+      "$18,600",
+      "$24,300",
+      "$775",
+      "$1,010"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": [
+      "Does metal roofing make noise in the rain?",
+      "Can my roof structure support tile?",
+      "Is metal roofing actually worth the extra cost?"
+    ]
+  },
+  "mold-remediation-addon.html": {
+    "title": "Mold Remediation Cost Add-On — Ridgeline",
+    "h1": "Mold Remediation Cost Add-On",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Mold Remediation Cost Add-On",
+    "tagPill": "Free calculator · common removal add-on",
+    "introP": "If mold turned up during a foam removal inspection, it's almost always priced as a separate line item. See what that add-on typically costs before your quote arrives.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1,080",
+      "$1,980",
+      "$250",
+      "$450"
+    ],
+    "resultAmt": "$1,080–$1,980",
+    "sliderDefaults": [
+      "180"
+    ],
+    "faqQuestions": []
+  },
+  "pillar-roofing.html": {
+    "title": "Roofing — Ridgeline",
+    "h1": "Roofing",
+    "breadcrumb": "Ridgeline / Roofing",
+    "tagPill": "Service topics",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$0"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "pillar-solar.html": {
+    "title": "Solar Systems — Ridgeline",
+    "h1": "Solar Systems",
+    "breadcrumb": "Ridgeline / Solar",
+    "tagPill": "Service topics",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$0"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "pillar-spray-foam-removal.html": {
+    "title": "Spray Foam Insulation Removal — Ridgeline",
+    "h1": "Spray Foam Insulation Removal",
+    "breadcrumb": "Ridgeline / Spray Foam Removal",
+    "tagPill": "Service topics",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$0"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "privacy-policy.html": {
+    "title": "Privacy Policy — Ridgeline",
+    "h1": "Privacy Policy",
+    "breadcrumb": "Ridgeline / Privacy Policy",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "re-insulation-calculator.html": {
+    "title": "Re-Insulation Cost Calculator — Ridgeline",
+    "h1": "Re-Insulation Cost Calculator",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Re-Insulation Cost Calculator",
+    "tagPill": "Free calculator · what comes after removal",
+    "introP": "Once foam is out, most homeowners re-insulate with something else entirely. Compare blown-in fiberglass, cellulose and new spray foam side by side before you decide.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1,540",
+      "$2,660",
+      "$1,260",
+      "$2,100",
+      "$3,080",
+      "$4,760",
+      "$14",
+      "$389"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [
+      "1,400"
+    ],
+    "faqQuestions": []
+  },
+  "removal-before-reroof-estimator.html": {
+    "title": "Removal-Before-Reroof Estimator — Ridgeline",
+    "h1": "Removal-Before-Reroof Estimator",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Removal-Before-Reroof Estimator",
+    "tagPill": "Free calculator · bridges two trades",
+    "introP": "Foam on the roof deck almost always means two jobs, not one: removal first, then whatever deck repair and re-roofing it takes to finish safely. Price the whole thing together.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$3,600",
+      "$5,200",
+      "$1,200",
+      "$2,400",
+      "$5,000",
+      "$6,600",
+      "$9,800",
+      "$14,200"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [
+      "22"
+    ],
+    "faqQuestions": []
+  },
+  "repair-vs-replace-checker.html": {
+    "title": "\"Repair vs. Replace?\" Checker — Ridgeline",
+    "h1": "\"Repair vs. Replace?\" Checker",
+    "breadcrumb": "Ridgeline / Roofing / \"Repair vs. Replace?\" Checker",
+    "tagPill": "60-second quiz · clear recommendation",
+    "introP": "Roof age alone doesn't tell you much. Answer three quick questions and we'll tell you whether a repair still makes sense — or whether you're about to throw good money after bad.",
+    "hasQuizCard": true,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "ridgeline-admin-console.html": {
+    "title": "Ridgeline Admin — Content & SEO Console",
+    "h1": "Good morning, Dana",
+    "breadcrumb": "",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$14",
+      "$9,800",
+      "$8,900",
+      "$22,900",
+      "$3",
+      "$7"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "roof-calculator__7_.html": {
+    "title": "Roof Replacement Cost Calculator",
+    "h1": "Roof ReplacementCost Calculator",
+    "breadcrumb": "",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$500",
+      "$800",
+      "$1,200",
+      "$600",
+      "$400",
+      "$350",
+      "$700",
+      "$1,800"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "roof-lifespan-estimator.html": {
+    "title": "Roof Age / Lifespan Estimator — Ridgeline",
+    "h1": "Roof Age / Lifespan Estimator",
+    "breadcrumb": "Ridgeline / Roofing / Roof Age / Lifespan Estimator",
+    "tagPill": "Free calculator · shareable result",
+    "introP": "Material and install year tell you more than \"it's old\" or \"it's fine.\" See exactly how much expected lifespan is left, based on your climate.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "roof-repair-estimator.html": {
+    "title": "Roof Repair Cost Estimator — Ridgeline",
+    "h1": "Roof Repair Cost Estimator",
+    "breadcrumb": "Ridgeline / Roofing / Roof Repair Cost Estimator",
+    "tagPill": "Free calculator · for smaller, non-replacement jobs",
+    "introP": "Not every roof problem needs a full replacement. Tell us what's wrong and how urgent it is, and we'll give you a realistic repair range — not a $12,000 quote for a $600 fix.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$12,000",
+      "$600",
+      "$420",
+      "$980",
+      "$150",
+      "$300",
+      "$420",
+      "$980"
+    ],
+    "resultAmt": "$420–$980",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "roof-replacement-calculator.html": {
+    "title": "Manual Roof Replacement Cost Calculator — Ridgeline",
+    "h1": "Manual Roof Replacement Cost Calculator",
+    "breadcrumb": "Ridgeline / Roofing / Manual Roof Replacement Cost Calculator",
+    "tagPill": "Free calculator · no address required",
+    "introP": "Skip the address lookup and enter your home's details directly. Same 2026 pricing engine as our address-based estimate — just a manual fallback when imagery isn't available or you'd rather type it in.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$10,200",
+      "$12,600",
+      "$8,900",
+      "$10,400",
+      "$10,200",
+      "$12,600",
+      "$17,800",
+      "$22,900"
+    ],
+    "resultAmt": "$10,200–$12,600",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-battery-calculator.html": {
+    "title": "Battery / Backup Calculator — Ridgeline",
+    "h1": "Battery / Backup Calculator",
+    "breadcrumb": "Ridgeline / Solar / Battery / Backup Calculator",
+    "tagPill": "Free calculator · high value in outage-prone areas",
+    "introP": "Solar without a battery still goes dark in an outage. Tell us what you want to keep running and for how long, and we'll size the battery.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$9",
+      "$12"
+    ],
+    "resultAmt": "10 kWh",
+    "sliderDefaults": [
+      "12"
+    ],
+    "faqQuestions": []
+  },
+  "solar-buy-loan-lease.html": {
+    "title": "Buy vs. Loan vs. Lease/PPA Comparison — Ridgeline",
+    "h1": "Buy vs. Loan vs. Lease/PPA Comparison",
+    "breadcrumb": "Ridgeline / Solar / Buy vs. Loan vs. Lease/PPA",
+    "tagPill": "Decision tool · the most-asked solar question post-25D",
+    "introP": "Same system, three very different 25-year outcomes. See what cash, financing and a lease actually cost once the federal purchase credit is out of the picture.",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": true,
+    "hasCityHero": false,
+    "priceNums": [
+      "$23,400",
+      "$23,400",
+      "$0",
+      "$31,200",
+      "$0",
+      "$198",
+      "$24,800",
+      "$0"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-city-houston.html": {
+    "title": "Solar Panel Costs in Houston, TX — Ridgeline",
+    "h1": "Solar Panel Costs in Houston, TX",
+    "breadcrumb": "Ridgeline / Solar / Texas / Houston Metro / Houston",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": true,
+    "priceNums": [
+      "$2",
+      "$15,800",
+      "$17,400",
+      "$1,550",
+      "$1,800",
+      "$20,600",
+      "$22,900",
+      "$2,050"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-co2-impact-calculator.html": {
+    "title": "CO2 / Environmental Impact Calculator — Ridgeline",
+    "h1": "CO₂ / Environmental Impact Calculator",
+    "breadcrumb": "Ridgeline / Solar / CO₂ / Environmental Impact Calculator",
+    "tagPill": "Free calculator · shareable result",
+    "introP": "See what your system actually offsets every year, in terms that are easier to picture than kilowatt-hours.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "8.4 tons/year",
+    "sliderDefaults": [
+      "7.8"
+    ],
+    "faqQuestions": []
+  },
+  "solar-ev-charger-calculator.html": {
+    "title": "EV Charger Savings Calculator — Ridgeline",
+    "h1": "EV Charger Savings Calculator",
+    "breadcrumb": "Ridgeline / Solar / EV Charger Savings Calculator",
+    "tagPill": "Free calculator · for solar households",
+    "introP": "Already generating your own power? See what charging an EV at home instead of buying gas actually saves you every year.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1,140",
+      "$449",
+      "$379",
+      "$299"
+    ],
+    "resultAmt": "$1,140/year",
+    "sliderDefaults": [
+      "12,000",
+      "90%"
+    ],
+    "faqQuestions": []
+  },
+  "solar-incentive-checker.html": {
+    "title": "State Incentive & Net-Metering Checker — Ridgeline",
+    "h1": "State Incentive & Net-Metering Checker",
+    "breadcrumb": "Ridgeline / Solar / State Incentive & Net-Metering Checker",
+    "tagPill": "Free calculator · the main affordability lever post-25D",
+    "introP": "With the 30% federal purchase credit gone, state and utility programs are what actually move the math. See exactly what applies to your address.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$1,000"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-metro-houston.html": {
+    "title": "Solar Panel Costs in the Houston Metro — Ridgeline",
+    "h1": "Solar Panel Costs in the Houston Metro",
+    "breadcrumb": "Ridgeline / Solar / Texas / Houston Metro",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": true,
+    "priceNums": [
+      "$2",
+      "$2",
+      "$2",
+      "$2",
+      "$2",
+      "$2",
+      "$2",
+      "$2"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-net-metering-calculator.html": {
+    "title": "Net-Metering Value Calculator — Ridgeline",
+    "h1": "Net-Metering Value Calculator",
+    "breadcrumb": "Ridgeline / Solar / Net-Metering Value Calculator",
+    "tagPill": "Free calculator · accuracy tool",
+    "introP": "\"Net metering\" means different things in different states. See exactly what your exported power is worth under your utility's actual policy — not a generic assumption.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$0",
+      "$0",
+      "$411"
+    ],
+    "resultAmt": "$411/year",
+    "sliderDefaults": [
+      "4,200"
+    ],
+    "faqQuestions": []
+  },
+  "solar-state-texas.html": {
+    "title": "Solar Panel Costs in Texas — Ridgeline",
+    "h1": "Solar Panel Costs in Texas",
+    "breadcrumb": "Ridgeline / Solar / Texas",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": true,
+    "priceNums": [
+      "$2",
+      "$13,400",
+      "$15,800",
+      "$20,900",
+      "$24,600",
+      "$25,600",
+      "$30,100"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "solar-system-size-estimator.html": {
+    "title": "System Size & Panel-Count Estimator — Ridgeline",
+    "h1": "System Size & Panel-Count Estimator",
+    "breadcrumb": "Ridgeline / Solar / System Size & Panel-Count Estimator",
+    "tagPill": "Free calculator · 30-second ballpark",
+    "introP": "Just want a rough number before diving into the full payback math? Two inputs get you a system size and panel count in seconds.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$210",
+      "$50",
+      "$250",
+      "$450",
+      "$650",
+      "$210"
+    ],
+    "resultAmt": "8.2 kW",
+    "sliderDefaults": [
+      "$210",
+      "1,100"
+    ],
+    "faqQuestions": []
+  },
+  "spray-foam-removal-calculator.html": {
+    "title": "Spray Foam Removal Cost Calculator — Ridgeline",
+    "h1": "Spray Foam Removal Cost Calculator",
+    "breadcrumb": "Ridgeline / Spray Foam Removal / Removal Cost Calculator",
+    "tagPill": "Free calculator · flagship tool",
+    "introP": "Removal, mold remediation and re-insulation are almost always priced together — not separately. See the full stack, not just a base number that grows once a contractor shows up.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$4,200",
+      "$6,300",
+      "$800",
+      "$1,500",
+      "$1,100",
+      "$1,900",
+      "$6,100",
+      "$9,700"
+    ],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "terms-of-use.html": {
+    "title": "Terms of Use — Ridgeline",
+    "h1": "Terms of Use",
+    "breadcrumb": "Ridgeline / Terms of Use",
+    "tagPill": "",
+    "introP": "",
+    "hasQuizCard": false,
+    "hasInputCard": false,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [],
+    "resultAmt": "",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  },
+  "tool-roof-estimate.html": {
+    "title": "Address-Based Instant Roof Estimate — Ridgeline",
+    "h1": "Address-Based Instant Roof Estimate",
+    "breadcrumb": "Ridgeline / Roofing / Tools & Calculators / Instant Roof Estimate",
+    "tagPill": "Flagship tool · address-based",
+    "introP": "Type your address, and we'll pull your roof size and pitch from aerial imagery — then show you a real cost range by material. No form, no phone call, no waiting.",
+    "hasQuizCard": false,
+    "hasInputCard": true,
+    "hasCompareCards": false,
+    "hasCityHero": false,
+    "priceNums": [
+      "$10",
+      "$12",
+      "$10,200",
+      "$12,600",
+      "$17,800",
+      "$22,900",
+      "$22,000",
+      "$31,500"
+    ],
+    "resultAmt": "$10,200–$12,600",
+    "sliderDefaults": [],
+    "faqQuestions": []
+  }
+}
